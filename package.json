@@ -1,0 +1,36 @@
+{
+  "name": "faibot-wa-ai",
+  "version": "1.0.0",
+  "description": "FaiBot - Asisten AI WhatsApp by Fhrydl (No-Prefix AI, Sticker, Image Gen, Anti View-Once, Anti Delete, Self-Control & Professional Panel CLI)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "ai",
+    "faibot",
+    "fhrydl"
+  ],
+  "author": "Fhrydl (Fahri)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.24",
+    "axios": "^1.7.9",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.7",
+    "form-data": "^4.0.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.5"
+  },
+  "overrides": {
+    "libsignal": "6.0.0"
+  }
+}
